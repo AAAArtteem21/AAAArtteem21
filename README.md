@@ -55,7 +55,6 @@ I build web applications, REST APIs and enjoy understanding how things work unde
 
 ---
 
-
 ## 💬 About Me
 
 * 💻 Backend developer working with Python and Django
@@ -68,4 +67,4 @@ I build web applications, REST APIs and enjoy understanding how things work unde
 
 ## 📫 Contact
 
-[GitHub](https://github.com/YOUR_USERNAME)
+[GitHub](https://github.com/AAAArtteem21)
