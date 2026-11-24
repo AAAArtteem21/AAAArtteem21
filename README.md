@@ -49,7 +49,7 @@ AI-powered helpdesk workflow for drafting and reviewing support replies.
 - [Derevo](https://github.com/AAAArtteem21) — 3D wooden picture catalog built with Django.
 - [WEBstore](https://github.com/AAAArtteem21/web-store) — Django web store project with a separate Vue frontend.
 - [app-news](https://github.com/AAAArtteem21/app-news) — Django news application.
-- [revivant](https://github.com/AAAArtteem21/revivant) — Django web project.
+- [revivant](https://github.com/AAAArtteem21/revivant) — web project.
 
 ---
 
