@@ -127,8 +127,11 @@ Helpdesk с LLM-черновиками ответов для операторо�
 ## 📊 GitHub
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AAAArtteem21&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AAAArtteem21&layout=compact&theme=tokyonight&hide_border=true" alt="languages" />
+
+![Followers](https://img.shields.io/github/followers/AAAArtteem21?style=for-the-badge&logo=github&color=2563eb)
+![Repos](https://img.shields.io/badge/Public_repos-10+-2563eb?style=for-the-badge)
+![Profile views](https://komarev.com/ghpvc/?username=AAAArtteem21&style=for-the-badge&color=0f172a)
+
 </div>
 
 ---
